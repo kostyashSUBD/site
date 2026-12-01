@@ -220,3 +220,68 @@ body {
     font-weight: 600;
     color: #3e2723;
 }
+/* Стили для секции Контакты */
+.contacts-section {
+    padding: 100px 0;
+    background-color: #fff; /* Выделяем секцию белым фоном */
+}
+
+.contacts-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.contacts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 50px;
+    margin-top: 40px;
+    align-items: center;
+}
+
+/* Элементы информации */
+.info-item {
+    margin-bottom: 30px;
+}
+
+.info-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #3e2723;
+    margin-bottom: 10px;
+}
+
+.info-item p {
+    font-size: 16px;
+    color: #6d4c41;
+    line-height: 1.6;
+}
+
+/* Контейнер для карты */
+.contacts-map {
+    box-shadow: 0 10px 30px rgba(62, 39, 35, 0.08);
+    border-radius: 15px;
+    overflow: hidden;
+    height: 350px;
+}
+
+/* Стили для подвала сайта (Footer) */
+.footer {
+    background-color: #3e2723;
+    color: #d7ccc8;
+    padding: 30px 0;
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
